@@ -5,7 +5,7 @@ int binary_search_iterative(vector<int> arr,int target){
     int low = 0;
     int high = arr.size()-1;
     while(low<=high){
-        int mid = (high + low) / 2;
+        int mid = (high + low) / 2;     // here we write mid = low + (high - low)/2 bcz if high=INT_MAX and also low=INT_MAX that's why overflow heppen
         if(arr[mid]==target) {
             return mid;
         }
