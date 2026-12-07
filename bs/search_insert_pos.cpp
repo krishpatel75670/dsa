@@ -4,7 +4,7 @@ using namespace std;
 int search_insear_position(vector<int> arr,int x){
     int low=0;
     int high=arr.size()-1;
-    int ans = high;
+    int ans = high+1;
     while(high>=low){
         int mid = low + (high - low)/2;
         if(arr[mid]>=x){
